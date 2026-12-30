@@ -1,0 +1,5 @@
+- Added chainmail under other armor using the vanilla armor slots.
+- Armor, toughness, knockback resistance, and Protection use the better value from each armor pair instead of adding both together.
+- Both armor pieces keep separate durability and take damage independently.
+- Added a combined tooltip showing both armor names, effective stats, enchantments, and separate durability.
+- Added resource-pack-compatible chainmail peek-out details.

@@ -1,0 +1,144 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.18.2
+
+> Task :compileJava FAILED
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                  ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: class, interface, enum, or record expected
+import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                           ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                                                     ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                                                       ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: class, interface, enum, or record expected
+import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                                                                ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:10: error: class, interface, enum, or record expected
+import net.minecraft.world.entity.ai.attributes.Attribute;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:11: error: class, interface, enum, or record expected
+import net.minecraft.world.entity.ai.attributes.Attributes;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:12: error: class, interface, enum, or record expected
+import net.minecraft.world.entity.player.Player;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:13: error: class, interface, enum, or record expected
+import net.minecraft.world.item.ItemStack;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:14: error: class, interface, enum, or record expected
+import net.minecraft.world.item.enchantment.Enchantment;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: class, interface, enum, or record expected
+import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+                                                              ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+                                                                ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: class, interface, enum, or record expected
+import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+                                                                         ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:16: error: class, interface, enum, or record expected
+import java.util.ArrayList;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:17: error: class, interface, enum, or record expected
+import java.util.LinkedHashMap;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:18: error: class, interface, enum, or record expected
+import java.util.List;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:19: error: class, interface, enum, or record expected
+import java.util.Locale;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:20: error: class, interface, enum, or record expected
+import java.util.Map;
+^
+20 errors
+
+[Incubating] Problems report is available at: file:///C:/Users/CeeDy/Desktop/Minecraft%20modding/chainmail_under_armor/26.1.2/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: class, interface, enum, or record expected
+  import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                             ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: class, interface, enum, or record expected
+  import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                                                                  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:10: error: class, interface, enum, or record expected
+  import net.minecraft.world.entity.ai.attributes.Attribute;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:11: error: class, interface, enum, or record expected
+  import net.minecraft.world.entity.ai.attributes.Attributes;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:12: error: class, interface, enum, or record expected
+  import net.minecraft.world.entity.player.Player;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:13: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.ItemStack;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:14: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.enchantment.Enchantment;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+                                                                           ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:16: error: class, interface, enum, or record expected
+  import java.util.ArrayList;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:17: error: class, interface, enum, or record expected
+  import java.util.LinkedHashMap;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:18: error: class, interface, enum, or record expected
+  import java.util.List;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:19: error: class, interface, enum, or record expected
+  import java.util.Locale;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:20: error: class, interface, enum, or record expected
+  import java.util.Map;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+  import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+  import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                    ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+  import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                                                       ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:9: error: illegal character: '`'
+  import net.minecraft.world.entity.EquipmentSlot;`r`nimport net.minecraft.core.Holder;`r`nimport net.minecraft.core.component.DataComponents;
+                                                                                         ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+  import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+                                                                ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+  import net.minecraft.world.item.enchantment.EnchantmentHelper;`r`nimport net.minecraft.world.item.enchantment.ItemEnchantments;
+                                                                  ^
+  20 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 5s
+1 actionable task: 1 executed

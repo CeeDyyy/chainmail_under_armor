@@ -1,0 +1,42 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.18.2
+
+> Task :compileJava
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:32: error: incompatible types: invalid method reference
+        ItemTooltipCallback.EVENT.register(ChainmailUnderArmorClient::onTooltip);
+                                           ^
+    method onTooltip in class ChainmailUnderArmorClient cannot be applied to given types
+      required: ItemStack,TooltipFlag,List<Component>
+      found:    ItemStack,TooltipContext,TooltipFlag,List<Component>
+      reason: actual and formal argument lists differ in length
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+1 error
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/CeeDy/Desktop/Minecraft%20modding/chainmail_under_armor/26.1.2/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:32: error: incompatible types: invalid method reference
+          ItemTooltipCallback.EVENT.register(ChainmailUnderArmorClient::onTooltip);
+                                             ^
+      method onTooltip in class ChainmailUnderArmorClient cannot be applied to given types
+        required: ItemStack,TooltipFlag,List<Component>
+        found:    ItemStack,TooltipContext,TooltipFlag,List<Component>
+        reason: actual and formal argument lists differ in length
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 6s
+1 actionable task: 1 executed

@@ -1,0 +1,94 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.18.2
+
+> Task :compileJava
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:31: error: incompatible types: incompatible parameter types in lambda expression
+        ItemTooltipCallback.EVENT.register((stack, context, lines) -> addCombinedArmorDetails(stack, lines));
+                                           ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: cannot find symbol
+        int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                          ^
+  symbol:   method getArmorSlots()
+  location: variable player of type Player
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: incompatible types: DamageSource cannot be converted to LivingEntity
+        int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                                            ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+            int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                              ^
+  required: ServerLevel,LivingEntity,DamageSource
+  found:    List<ItemStack>,DamageSource
+  reason: actual and formal argument lists differ in length
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+            int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                                                          ^
+  where E is a type-variable:
+    E extends Object declared in method <E>of(E)
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+            int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                              ^
+  required: ServerLevel,LivingEntity,DamageSource
+  found:    List<ItemStack>,DamageSource
+  reason: actual and formal argument lists differ in length
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+            int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                                                          ^
+  where E is a type-variable:
+    E extends Object declared in method <E>of(E)
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+7 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/CeeDy/Desktop/Minecraft%20modding/chainmail_under_armor/26.1.2/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+              int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                                ^
+    required: ServerLevel,LivingEntity,DamageSource
+    found:    List<ItemStack>,DamageSource
+    reason: actual and formal argument lists differ in length
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+              int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                                ^
+    required: ServerLevel,LivingEntity,DamageSource
+    found:    List<ItemStack>,DamageSource
+    reason: actual and formal argument lists differ in length
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:31: error: incompatible types: incompatible parameter types in lambda expression
+          ItemTooltipCallback.EVENT.register((stack, context, lines) -> addCombinedArmorDetails(stack, lines));
+                                             ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: incompatible types: DamageSource cannot be converted to LivingEntity
+          int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                                              ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+              int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                                                            ^
+    where E is a type-variable:
+      E extends Object declared in method <E>of(E)
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+              int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                                                            ^
+    where E is a type-variable:
+      E extends Object declared in method <E>of(E)
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: cannot find symbol
+          int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                            ^
+    symbol:   method getArmorSlots()
+    location: variable player of type Player
+  7 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 6s
+1 actionable task: 1 executed

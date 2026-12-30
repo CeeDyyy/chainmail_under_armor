@@ -1,0 +1,30 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.18.2
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/CeeDy/Desktop/Minecraft%20modding/chainmail_under_armor/26.1.2/build/reports/problems/problems-report.html
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\render\ChainmailUnderlayModel.java:33: error: incompatible types: ModelPart cannot be converted to ModelPartAccessor
+        ModelPartAccessor accessor = (ModelPartAccessor) source;
+                                                         ^
+1 error
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\render\ChainmailUnderlayModel.java:33: error: incompatible types: ModelPart cannot be converted to ModelPartAccessor
+          ModelPartAccessor accessor = (ModelPartAccessor) source;
+                                                           ^
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 4s
+1 actionable task: 1 executed

@@ -1,0 +1,24 @@
+# Gradle & Fabric Loom
+.gradle/
+build/
+out/
+remappedSrc/
+
+# Minecraft Run & Logs
+run/
+logs/
+crash-reports/
+
+# IDE (VS Code / IntelliJ / Eclipse)
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# OS Files
+.DS_Store
+Thumbs.db

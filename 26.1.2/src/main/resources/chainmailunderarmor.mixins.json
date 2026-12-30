@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.chainmailunderarmor.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ArmorItemMixin",
+    "EnchantmentHelperMixin",
+    "PlayerEntityMixin",
+    "PlayerInventoryMixin",
+    "ScreenHandlerMixin"
+  ],
+  "client": [
+    "ArmorFeatureRendererMixin",
+    "ModelPartAccessor",
+    "CreativeInventoryScreenAccessor",
+    "CreativeInventoryScreenMixin",
+    "CreativeSlotAccessor",
+    "HandledScreenMixin",
+    "HandledScreenHandlerAccessor",
+    "SlotAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+
+
+
+
+
+

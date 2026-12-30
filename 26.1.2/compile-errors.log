@@ -1,0 +1,830 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.18.2
+
+> Task :compileJava
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:6: error: cannot find symbol
+import net.minecraft.resources.ResourceLocation;
+                              ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.resources
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:14: error: cannot find symbol
+import net.minecraft.world.item.ArmorItem;
+                               ^
+  symbol:   class ArmorItem
+  location: package net.minecraft.world.item
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:99: error: cannot find symbol
+    public static ResourceLocation id(String path) {
+                  ^
+  symbol:   class ResourceLocation
+  location: class ChainmailUnderArmor
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorFeatureRendererMixin.java:13: error: cannot find symbol
+import net.minecraft.world.item.ArmorItem;
+                               ^
+  symbol:   class ArmorItem
+  location: package net.minecraft.world.item
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorFeatureRendererMixin.java:35: error: cannot find symbol
+                                                                  int light, ArmorItem item,
+                                                                             ^
+  symbol:   class ArmorItem
+  location: class ArmorFeatureRendererMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:7: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:10: error: cannot find symbol
+import net.minecraft.world.item.ArmorItem;
+                               ^
+  symbol:   class ArmorItem
+  location: package net.minecraft.world.item
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:22: error: cannot find symbol
+                                                CallbackInfoReturnable<InteractionResultHolder<ItemStack>> cir) {
+                                                                       ^
+  symbol:   class InteractionResultHolder
+  location: class ArmorItemMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:8: error: cannot find symbol
+import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+                                            ^
+  symbol:   class PacketByteBufs
+  location: package net.fabricmc.fabric.api.networking.v1
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:15: error: cannot find symbol
+import net.minecraft.world.inventory.ClickType;
+                                    ^
+  symbol:   class ClickType
+  location: package net.minecraft.world.inventory
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:31: error: cannot find symbol
+                                                                         ClickType actionType, CallbackInfo ci) {
+                                                                         ^
+  symbol:   class ClickType
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:45: error: cannot find symbol
+                                                                        ClickType actionType, CallbackInfo ci) {
+                                                                        ^
+  symbol:   class ClickType
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:59: error: cannot find symbol
+                                                                        ClickType actionType, CallbackInfo ci) {
+                                                                        ^
+  symbol:   class ClickType
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:68: error: cannot find symbol
+                                                               ClickType actionType, CallbackInfo ci) {
+                                                               ^
+  symbol:   class ClickType
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:88: error: cannot find symbol
+                                                                  ClickType actionType) {
+                                                                  ^
+  symbol:   class ClickType
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\HandledScreenMixin.java:6: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\HandledScreenMixin.java:25: error: cannot find symbol
+    private void chainmailUnderArmor$drawUnderlayIcon(GuiGraphics context, Slot slot, CallbackInfo ci) {
+                                                      ^
+  symbol:   class GuiGraphics
+  location: class HandledScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\HandledScreenMixin.java:53: error: cannot find symbol
+    private void chainmailUnderArmor$restoreOuterIconPosition(GuiGraphics context, Slot slot, CallbackInfo ci) {
+                                                              ^
+  symbol:   class GuiGraphics
+  location: class HandledScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:11: error: cannot find symbol
+import net.minecraft.world.inventory.ClickType;
+                                    ^
+  symbol:   class ClickType
+  location: package net.minecraft.world.inventory
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:23: error: cannot find symbol
+                                                             ClickType actionType, Player player,
+                                                             ^
+  symbol:   class ClickType
+  location: class ScreenHandlerMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:3: error: cannot find symbol
+import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+                                            ^
+  symbol:   class PacketByteBufs
+  location: package net.fabricmc.fabric.api.networking.v1
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:6: error: cannot find symbol
+import net.minecraft.resources.ResourceLocation;
+                              ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.resources
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:13: error: cannot find symbol
+    public static final ResourceLocation SYNC_UNDERLAY = ChainmailUnderArmor.id("sync_underlay");
+                        ^
+  symbol:   class ResourceLocation
+  location: class UnderlayNetworking
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:14: error: cannot find symbol
+    public static final ResourceLocation CLEAR_UNDERLAYS = ChainmailUnderArmor.id("clear_underlays");
+                        ^
+  symbol:   class ResourceLocation
+  location: class UnderlayNetworking
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:15: error: cannot find symbol
+    public static final ResourceLocation UPDATE_UNDERLAY = ChainmailUnderArmor.id("update_underlay");
+                        ^
+  symbol:   class ResourceLocation
+  location: class UnderlayNetworking
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:18: error: cannot find symbol
+@Mixin(ArmorItem.class)
+       ^
+  symbol: class ArmorItem
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:33: error: cannot find symbol
+        Multimap<Attribute, AttributeModifier> modifiers = stack.getAttributeModifiers(slot);
+                                                                ^
+  symbol:   method getAttributeModifiers(EquipmentSlot)
+  location: variable stack of type ItemStack
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:34: error: incompatible types: Holder<Attribute> cannot be converted to Attribute
+        for (Attribute attribute : List.of(Attributes.ARMOR,
+                                          ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:39: error: cannot find symbol
+                if (modifier.getOperation() == AttributeModifier.Operation.ADDITION) {
+                            ^
+  symbol:   method getOperation()
+  location: variable modifier of type AttributeModifier
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:39: error: cannot find symbol
+                if (modifier.getOperation() == AttributeModifier.Operation.ADDITION) {
+                                                                          ^
+  symbol:   variable ADDITION
+  location: class Operation
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:40: error: cannot find symbol
+                    total += modifier.getAmount();
+                                     ^
+  symbol:   method getAmount()
+  location: variable modifier of type AttributeModifier
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:22: error: incompatible types: inference variable K has incompatible bounds
+    private static final Map<Attribute, UUID> UNDERLAY_MODIFIERS = Map.of(
+                                                                         ^
+    equality constraints: Attribute
+    lower bounds: Holder<Attribute>
+  where K,V are type-variables:
+    K extends Object declared in method <K,V>of(K,V,K,V,K,V)
+    V extends Object declared in method <K,V>of(K,V,K,V,K,V)
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:31: error: cannot find symbol
+        ServerTickEvents.END_WORLD_TICK.register(this::updatePlayers);
+                        ^
+  symbol:   variable END_WORLD_TICK
+  location: class ServerTickEvents
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:67: error: incompatible types: Attribute cannot be converted to Holder<Attribute>
+            AttributeInstance instance = player.getAttribute(entry.getKey());
+                                                                         ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:69: error: incompatible types: UUID cannot be converted to Identifier
+            AttributeModifier existing = instance.getModifier(entry.getValue());
+                                                                            ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:71: error: cannot find symbol
+            if (existing != null && Math.abs(existing.getAmount() - desired) < 0.0001) continue;
+                                                     ^
+  symbol:   method getAmount()
+  location: variable existing of type AttributeModifier
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:72: error: no suitable method found for removeModifier(UUID)
+            if (existing != null) instance.removeModifier(entry.getValue());
+                                          ^
+    method AttributeInstance.removeModifier(AttributeModifier) is not applicable
+      (argument mismatch; UUID cannot be converted to AttributeModifier)
+    method AttributeInstance.removeModifier(Identifier) is not applicable
+      (argument mismatch; UUID cannot be converted to Identifier)
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:76: error: cannot find symbol
+                        AttributeModifier.Operation.ADDITION));
+                                                   ^
+  symbol:   variable ADDITION
+  location: class Operation
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:82: error: cannot find symbol
+        return stack.getItem() instanceof ArmorItem armor
+                                          ^
+  symbol:   class ArmorItem
+  location: class ChainmailUnderArmor
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:84: error: cannot find symbol
+                && armor.getMaterial() == net.minecraft.world.item.ArmorMaterials.CHAIN;
+                                                                  ^
+  symbol:   class ArmorMaterials
+  location: package net.minecraft.world.item
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:88: error: cannot find symbol
+        return stack.getItem() instanceof ArmorItem armor && armor.getEquipmentSlot() == slot;
+                                          ^
+  symbol:   class ArmorItem
+  location: class ChainmailUnderArmor
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:92: error: cannot find symbol
+        if (!ItemStack.isSameItemSameTags(previous, equipped) || player.level().isClientSide || player.isSilent()
+                      ^
+  symbol:   method isSameItemSameTags(ItemStack,ItemStack)
+  location: class ItemStack
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:92: error: isClientSide has private access in Level
+        if (!ItemStack.isSameItemSameTags(previous, equipped) || player.level().isClientSide || player.isSilent()
+                                                                               ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:93: error: cannot find symbol
+                || !(equipped.getItem() instanceof ArmorItem armor)) return;
+                                                   ^
+  symbol:   class ArmorItem
+  location: class ChainmailUnderArmor
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:100: error: cannot find symbol
+        return new ResourceLocation(MOD_ID, path);
+                   ^
+  symbol:   class ResourceLocation
+  location: class ChainmailUnderArmor
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:25: error: incompatible types: incompatible parameter types in lambda expression
+        ItemTooltipCallback.EVENT.register((stack, context, lines) -> addCombinedArmorDetails(stack, lines));
+                                           ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:89: error: incompatible types: Holder<Attribute> cannot be converted to Attribute
+        for (Attribute attribute : List.of(Attributes.ARMOR,
+                                          ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:112: error: cannot find symbol
+        Map<Enchantment, Integer> outerEnchantments = EnchantmentHelper.getEnchantments(outer);
+                                                                       ^
+  symbol:   method getEnchantments(ItemStack)
+  location: class EnchantmentHelper
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:114: error: cannot find symbol
+        EnchantmentHelper.getEnchantments(underlay).forEach((enchantment, level) ->
+                         ^
+  symbol:   method getEnchantments(ItemStack)
+  location: class EnchantmentHelper
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:120: error: method getFullname in record Enchantment cannot be applied to given types;
+            Component enchantmentLine = entry.getKey().getFullname(entry.getValue());
+                                                      ^
+  required: Holder<Enchantment>,int
+  found:    Integer
+  reason: actual and formal argument lists differ in length
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:120: error: incompatible types: Integer cannot be converted to Holder<Enchantment>
+            Component enchantmentLine = entry.getKey().getFullname(entry.getValue());
+                                                                                 ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:122: error: incompatible types: Enchantment cannot be converted to Holder<Enchantment>
+            int underlayLevel = EnchantmentHelper.getItemEnchantmentLevel(entry.getKey(), underlay);
+                                                                                      ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:125: error: cannot find symbol
+                    entry.getKey().isCurse() ? ChatFormatting.RED : ChatFormatting.GRAY);
+                                  ^
+  symbol:   method isCurse()
+  location: class Enchantment
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:133: error: method getFullname in record Enchantment cannot be applied to given types;
+                    current.equals(entry.getKey().getFullname(entry.getValue()).getString()));
+                                                 ^
+  required: Holder<Enchantment>,int
+  found:    Integer
+  reason: actual and formal argument lists differ in length
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:133: error: incompatible types: Integer cannot be converted to Holder<Enchantment>
+                    current.equals(entry.getKey().getFullname(entry.getValue()).getString()));
+                                                                            ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorFeatureRendererMixin.java:54: error: cannot find symbol
+                || !(underlay.getItem() instanceof ArmorItem chainmail)) {
+                                                   ^
+  symbol:   class ArmorItem
+  location: class ArmorFeatureRendererMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:23: error: cannot find symbol
+        ArmorItem thisArmor = (ArmorItem) (Object) this;
+        ^
+  symbol:   class ArmorItem
+  location: class ArmorItemMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:23: error: cannot find symbol
+        ArmorItem thisArmor = (ArmorItem) (Object) this;
+                               ^
+  symbol:   class ArmorItem
+  location: class ArmorItemMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:37: error: isClientSide has private access in Level
+            cir.setReturnValue(InteractionResultHolder.sidedSuccess(held, world.isClientSide));
+                                                                               ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:37: error: cannot find symbol
+            cir.setReturnValue(InteractionResultHolder.sidedSuccess(held, world.isClientSide));
+                               ^
+  symbol:   variable InteractionResultHolder
+  location: class ArmorItemMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:32: error: cannot find symbol
+        if (slot == null || actionType != ClickType.QUICK_MOVE
+                                          ^
+  symbol:   variable ClickType
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:40: error: cannot find symbol
+        ClientPlayNetworking.send(UnderlayNetworking.CLEAR_UNDERLAYS, PacketByteBufs.empty());
+                                                                      ^
+  symbol:   variable PacketByteBufs
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:76: error: cannot find symbol
+                var buffer = PacketByteBufs.create();
+                             ^
+  symbol:   variable PacketByteBufs
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:95: error: cannot find symbol
+        if (actionType == ClickType.QUICK_MOVE) {
+                          ^
+  symbol:   variable ClickType
+  location: class CreativeInventoryScreenMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: cannot find symbol
+        int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                          ^
+  symbol:   method getArmorSlots()
+  location: variable player of type Player
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: incompatible types: DamageSource cannot be converted to LivingEntity
+        int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                                            ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+            int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                              ^
+  required: ServerLevel,LivingEntity,DamageSource
+  found:    List<ItemStack>,DamageSource
+  reason: actual and formal argument lists differ in length
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+            int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                                                          ^
+  where E is a type-variable:
+    E extends Object declared in method <E>of(E)
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+            int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                              ^
+  required: ServerLevel,LivingEntity,DamageSource
+  found:    List<ItemStack>,DamageSource
+  reason: actual and formal argument lists differ in length
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+            int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                                                          ^
+  where E is a type-variable:
+    E extends Object declared in method <E>of(E)
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:41: error: isClientSide has private access in Level
+        if (player.level().isClientSide || amount <= 0) return;
+                          ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:49: error: no suitable method found for hurtAndBreak(int,Player,(broken)->[...]MPTY))
+            underlay.hurtAndBreak(wear, player, broken -> chainmailUnderArmor$set(slot, ItemStack.EMPTY));
+                    ^
+    method ItemStack.hurtAndBreak(int,LivingEntity,InteractionHand) is not applicable
+      (argument mismatch; InteractionHand is not a functional interface)
+    method ItemStack.hurtAndBreak(int,LivingEntity,EquipmentSlot) is not applicable
+      (argument mismatch; EquipmentSlot is not a functional interface)
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:64: error: cannot find symbol
+            list.add(stack.save(entry));
+                          ^
+  symbol:   method save(CompoundTag)
+  location: variable stack of type ItemStack
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:72: error: method getList in class CompoundTag cannot be applied to given types;
+        ListTag list = nbt.getList(chainmailUnderArmor$NBT_KEY, Tag.TAG_COMPOUND);
+                          ^
+  required: String
+  found:    String,byte
+  reason: actual and formal argument lists differ in length
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:74: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+            CompoundTag entry = list.getCompound(i);
+                                                ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:75: error: incompatible types: Optional<String> cannot be converted to String
+            EquipmentSlot slot = EquipmentSlot.byName(entry.getString("Slot"));
+                                                                     ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:76: error: cannot find symbol
+            ItemStack stack = ItemStack.of(entry);
+                                       ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerInventoryMixin.java:29: error: isClientSide has private access in Level
+        if (current.isEmpty() && !incoming.isEmpty() && !wearer.level().isClientSide) {
+                                                                       ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:31: error: cannot find symbol
+        if (actionType == ClickType.QUICK_MOVE
+                          ^
+  symbol:   variable ClickType
+  location: class ScreenHandlerMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:42: error: cannot find symbol
+            if (actionType == ClickType.PICKUP && handler.getCarried().isEmpty()) {
+                              ^
+  symbol:   variable ClickType
+  location: class ScreenHandlerMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:54: error: cannot find symbol
+        if (actionType != ClickType.PICKUP) return;
+                          ^
+  symbol:   variable ClickType
+  location: class ScreenHandlerMixin
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:76: error: cannot find symbol
+        if (!(stack.getItem() instanceof net.minecraft.world.item.ArmorItem armor)) return false;
+                                                                 ^
+  symbol:   class ArmorItem
+  location: package net.minecraft.world.item
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:21: error: cannot find symbol
+        FriendlyByteBuf buffer = PacketByteBufs.create();
+                                 ^
+  symbol:   variable PacketByteBufs
+  location: class UnderlayNetworking
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:23: error: cannot find symbol
+        buffer.writeItem(UnderlayAccess.get(player, slot));
+              ^
+  symbol:   method writeItem(ItemStack)
+  location: variable buffer of type FriendlyByteBuf
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+84 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/CeeDy/Desktop/Minecraft%20modding/chainmail_under_armor/26.1.2/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:120: error: method getFullname in record Enchantment cannot be applied to given types;
+              Component enchantmentLine = entry.getKey().getFullname(entry.getValue());
+                                                        ^
+    required: Holder<Enchantment>,int
+    found:    Integer
+    reason: actual and formal argument lists differ in length
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:133: error: method getFullname in record Enchantment cannot be applied to given types;
+                      current.equals(entry.getKey().getFullname(entry.getValue()).getString()));
+                                                   ^
+    required: Holder<Enchantment>,int
+    found:    Integer
+    reason: actual and formal argument lists differ in length
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+              int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                                ^
+    required: ServerLevel,LivingEntity,DamageSource
+    found:    List<ItemStack>,DamageSource
+    reason: actual and formal argument lists differ in length
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: method getDamageProtection in class EnchantmentHelper cannot be applied to given types;
+              int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                                ^
+    required: ServerLevel,LivingEntity,DamageSource
+    found:    List<ItemStack>,DamageSource
+    reason: actual and formal argument lists differ in length
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:72: error: method getList in class CompoundTag cannot be applied to given types;
+          ListTag list = nbt.getList(chainmailUnderArmor$NBT_KEY, Tag.TAG_COMPOUND);
+                            ^
+    required: String
+    found:    String,byte
+    reason: actual and formal argument lists differ in length
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:72: error: no suitable method found for removeModifier(UUID)
+              if (existing != null) instance.removeModifier(entry.getValue());
+                                            ^
+      method AttributeInstance.removeModifier(AttributeModifier) is not applicable
+        (argument mismatch; UUID cannot be converted to AttributeModifier)
+      method AttributeInstance.removeModifier(Identifier) is not applicable
+        (argument mismatch; UUID cannot be converted to Identifier)
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:49: error: no suitable method found for hurtAndBreak(int,Player,(broken)->[...]MPTY))
+              underlay.hurtAndBreak(wear, player, broken -> chainmailUnderArmor$set(slot, ItemStack.EMPTY));
+                      ^
+      method ItemStack.hurtAndBreak(int,LivingEntity,InteractionHand) is not applicable
+        (argument mismatch; InteractionHand is not a functional interface)
+      method ItemStack.hurtAndBreak(int,LivingEntity,EquipmentSlot) is not applicable
+        (argument mismatch; EquipmentSlot is not a functional interface)
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:34: error: incompatible types: Holder<Attribute> cannot be converted to Attribute
+          for (Attribute attribute : List.of(Attributes.ARMOR,
+                                            ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:22: error: incompatible types: inference variable K has incompatible bounds
+      private static final Map<Attribute, UUID> UNDERLAY_MODIFIERS = Map.of(
+                                                                           ^
+      equality constraints: Attribute
+      lower bounds: Holder<Attribute>
+    where K,V are type-variables:
+      K extends Object declared in method <K,V>of(K,V,K,V,K,V)
+      V extends Object declared in method <K,V>of(K,V,K,V,K,V)
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:67: error: incompatible types: Attribute cannot be converted to Holder<Attribute>
+              AttributeInstance instance = player.getAttribute(entry.getKey());
+                                                                           ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:69: error: incompatible types: UUID cannot be converted to Identifier
+              AttributeModifier existing = instance.getModifier(entry.getValue());
+                                                                              ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:25: error: incompatible types: incompatible parameter types in lambda expression
+          ItemTooltipCallback.EVENT.register((stack, context, lines) -> addCombinedArmorDetails(stack, lines));
+                                             ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:89: error: incompatible types: Holder<Attribute> cannot be converted to Attribute
+          for (Attribute attribute : List.of(Attributes.ARMOR,
+                                            ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:120: error: incompatible types: Integer cannot be converted to Holder<Enchantment>
+              Component enchantmentLine = entry.getKey().getFullname(entry.getValue());
+                                                                                   ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:122: error: incompatible types: Enchantment cannot be converted to Holder<Enchantment>
+              int underlayLevel = EnchantmentHelper.getItemEnchantmentLevel(entry.getKey(), underlay);
+                                                                                        ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:133: error: incompatible types: Integer cannot be converted to Holder<Enchantment>
+                      current.equals(entry.getKey().getFullname(entry.getValue()).getString()));
+                                                                              ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: incompatible types: DamageSource cannot be converted to LivingEntity
+          int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                                              ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:31: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+              int outerValue = EnchantmentHelper.getDamageProtection(List.of(outer), source);
+                                                                            ^
+    where E is a type-variable:
+      E extends Object declared in method <E>of(E)
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:32: error: incompatible types: no instance(s) of type variable(s) E exist so that List<E> conforms to ServerLevel
+              int underValue = EnchantmentHelper.getDamageProtection(List.of(under), source);
+                                                                            ^
+    where E is a type-variable:
+      E extends Object declared in method <E>of(E)
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:74: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+              CompoundTag entry = list.getCompound(i);
+                                                  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:75: error: incompatible types: Optional<String> cannot be converted to String
+              EquipmentSlot slot = EquipmentSlot.byName(entry.getString("Slot"));
+                                                                       ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:6: error: cannot find symbol
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+    symbol:   class ResourceLocation
+    location: package net.minecraft.resources
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:14: error: cannot find symbol
+  import net.minecraft.world.item.ArmorItem;
+                                 ^
+    symbol:   class ArmorItem
+    location: package net.minecraft.world.item
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:99: error: cannot find symbol
+      public static ResourceLocation id(String path) {
+                    ^
+    symbol:   class ResourceLocation
+    location: class ChainmailUnderArmor
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorFeatureRendererMixin.java:13: error: cannot find symbol
+  import net.minecraft.world.item.ArmorItem;
+                                 ^
+    symbol:   class ArmorItem
+    location: package net.minecraft.world.item
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorFeatureRendererMixin.java:35: error: cannot find symbol
+                                                                    int light, ArmorItem item,
+                                                                               ^
+    symbol:   class ArmorItem
+    location: class ArmorFeatureRendererMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:7: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:10: error: cannot find symbol
+  import net.minecraft.world.item.ArmorItem;
+                                 ^
+    symbol:   class ArmorItem
+    location: package net.minecraft.world.item
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:22: error: cannot find symbol
+                                                  CallbackInfoReturnable<InteractionResultHolder<ItemStack>> cir) {
+                                                                         ^
+    symbol:   class InteractionResultHolder
+    location: class ArmorItemMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:8: error: cannot find symbol
+  import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+                                              ^
+    symbol:   class PacketByteBufs
+    location: package net.fabricmc.fabric.api.networking.v1
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:15: error: cannot find symbol
+  import net.minecraft.world.inventory.ClickType;
+                                      ^
+    symbol:   class ClickType
+    location: package net.minecraft.world.inventory
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:31: error: cannot find symbol
+                                                                           ClickType actionType, CallbackInfo ci) {
+                                                                           ^
+    symbol:   class ClickType
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:45: error: cannot find symbol
+                                                                          ClickType actionType, CallbackInfo ci) {
+                                                                          ^
+    symbol:   class ClickType
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:59: error: cannot find symbol
+                                                                          ClickType actionType, CallbackInfo ci) {
+                                                                          ^
+    symbol:   class ClickType
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:68: error: cannot find symbol
+                                                                 ClickType actionType, CallbackInfo ci) {
+                                                                 ^
+    symbol:   class ClickType
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:88: error: cannot find symbol
+                                                                    ClickType actionType) {
+                                                                    ^
+    symbol:   class ClickType
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\HandledScreenMixin.java:6: error: cannot find symbol
+  import net.minecraft.client.gui.GuiGraphics;
+                                 ^
+    symbol:   class GuiGraphics
+    location: package net.minecraft.client.gui
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\HandledScreenMixin.java:25: error: cannot find symbol
+      private void chainmailUnderArmor$drawUnderlayIcon(GuiGraphics context, Slot slot, CallbackInfo ci) {
+                                                        ^
+    symbol:   class GuiGraphics
+    location: class HandledScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\HandledScreenMixin.java:53: error: cannot find symbol
+      private void chainmailUnderArmor$restoreOuterIconPosition(GuiGraphics context, Slot slot, CallbackInfo ci) {
+                                                                ^
+    symbol:   class GuiGraphics
+    location: class HandledScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:11: error: cannot find symbol
+  import net.minecraft.world.inventory.ClickType;
+                                      ^
+    symbol:   class ClickType
+    location: package net.minecraft.world.inventory
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:23: error: cannot find symbol
+                                                               ClickType actionType, Player player,
+                                                               ^
+    symbol:   class ClickType
+    location: class ScreenHandlerMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:3: error: cannot find symbol
+  import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+                                              ^
+    symbol:   class PacketByteBufs
+    location: package net.fabricmc.fabric.api.networking.v1
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:6: error: cannot find symbol
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+    symbol:   class ResourceLocation
+    location: package net.minecraft.resources
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:13: error: cannot find symbol
+      public static final ResourceLocation SYNC_UNDERLAY = ChainmailUnderArmor.id("sync_underlay");
+                          ^
+    symbol:   class ResourceLocation
+    location: class UnderlayNetworking
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:14: error: cannot find symbol
+      public static final ResourceLocation CLEAR_UNDERLAYS = ChainmailUnderArmor.id("clear_underlays");
+                          ^
+    symbol:   class ResourceLocation
+    location: class UnderlayNetworking
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:15: error: cannot find symbol
+      public static final ResourceLocation UPDATE_UNDERLAY = ChainmailUnderArmor.id("update_underlay");
+                          ^
+    symbol:   class ResourceLocation
+    location: class UnderlayNetworking
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:39: error: cannot find symbol
+                  if (modifier.getOperation() == AttributeModifier.Operation.ADDITION) {
+                                                                            ^
+    symbol:   variable ADDITION
+    location: class Operation
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:31: error: cannot find symbol
+          ServerTickEvents.END_WORLD_TICK.register(this::updatePlayers);
+                          ^
+    symbol:   variable END_WORLD_TICK
+    location: class ServerTickEvents
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:76: error: cannot find symbol
+                          AttributeModifier.Operation.ADDITION));
+                                                     ^
+    symbol:   variable ADDITION
+    location: class Operation
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:82: error: cannot find symbol
+          return stack.getItem() instanceof ArmorItem armor
+                                            ^
+    symbol:   class ArmorItem
+    location: class ChainmailUnderArmor
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:84: error: cannot find symbol
+                  && armor.getMaterial() == net.minecraft.world.item.ArmorMaterials.CHAIN;
+                                                                    ^
+    symbol:   class ArmorMaterials
+    location: package net.minecraft.world.item
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:88: error: cannot find symbol
+          return stack.getItem() instanceof ArmorItem armor && armor.getEquipmentSlot() == slot;
+                                            ^
+    symbol:   class ArmorItem
+    location: class ChainmailUnderArmor
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:93: error: cannot find symbol
+                  || !(equipped.getItem() instanceof ArmorItem armor)) return;
+                                                     ^
+    symbol:   class ArmorItem
+    location: class ChainmailUnderArmor
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:100: error: cannot find symbol
+          return new ResourceLocation(MOD_ID, path);
+                     ^
+    symbol:   class ResourceLocation
+    location: class ChainmailUnderArmor
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorFeatureRendererMixin.java:54: error: cannot find symbol
+                  || !(underlay.getItem() instanceof ArmorItem chainmail)) {
+                                                     ^
+    symbol:   class ArmorItem
+    location: class ArmorFeatureRendererMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:23: error: cannot find symbol
+          ArmorItem thisArmor = (ArmorItem) (Object) this;
+          ^
+    symbol:   class ArmorItem
+    location: class ArmorItemMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:23: error: cannot find symbol
+          ArmorItem thisArmor = (ArmorItem) (Object) this;
+                                 ^
+    symbol:   class ArmorItem
+    location: class ArmorItemMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:37: error: cannot find symbol
+              cir.setReturnValue(InteractionResultHolder.sidedSuccess(held, world.isClientSide));
+                                 ^
+    symbol:   variable InteractionResultHolder
+    location: class ArmorItemMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:32: error: cannot find symbol
+          if (slot == null || actionType != ClickType.QUICK_MOVE
+                                            ^
+    symbol:   variable ClickType
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:40: error: cannot find symbol
+          ClientPlayNetworking.send(UnderlayNetworking.CLEAR_UNDERLAYS, PacketByteBufs.empty());
+                                                                        ^
+    symbol:   variable PacketByteBufs
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:76: error: cannot find symbol
+                  var buffer = PacketByteBufs.create();
+                               ^
+    symbol:   variable PacketByteBufs
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\CreativeInventoryScreenMixin.java:95: error: cannot find symbol
+          if (actionType == ClickType.QUICK_MOVE) {
+                            ^
+    symbol:   variable ClickType
+    location: class CreativeInventoryScreenMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:31: error: cannot find symbol
+          if (actionType == ClickType.QUICK_MOVE
+                            ^
+    symbol:   variable ClickType
+    location: class ScreenHandlerMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:42: error: cannot find symbol
+              if (actionType == ClickType.PICKUP && handler.getCarried().isEmpty()) {
+                                ^
+    symbol:   variable ClickType
+    location: class ScreenHandlerMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:54: error: cannot find symbol
+          if (actionType != ClickType.PICKUP) return;
+                            ^
+    symbol:   variable ClickType
+    location: class ScreenHandlerMixin
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ScreenHandlerMixin.java:76: error: cannot find symbol
+          if (!(stack.getItem() instanceof net.minecraft.world.item.ArmorItem armor)) return false;
+                                                                   ^
+    symbol:   class ArmorItem
+    location: package net.minecraft.world.item
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:21: error: cannot find symbol
+          FriendlyByteBuf buffer = PacketByteBufs.create();
+                                   ^
+    symbol:   variable PacketByteBufs
+    location: class UnderlayNetworking
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:92: error: isClientSide has private access in Level
+          if (!ItemStack.isSameItemSameTags(previous, equipped) || player.level().isClientSide || player.isSilent()
+                                                                                 ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:37: error: isClientSide has private access in Level
+              cir.setReturnValue(InteractionResultHolder.sidedSuccess(held, world.isClientSide));
+                                                                                 ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:41: error: isClientSide has private access in Level
+          if (player.level().isClientSide || amount <= 0) return;
+                            ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerInventoryMixin.java:29: error: isClientSide has private access in Level
+          if (current.isEmpty() && !incoming.isEmpty() && !wearer.level().isClientSide) {
+                                                                         ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\ArmorItemMixin.java:18: error: cannot find symbol
+  @Mixin(ArmorItem.class)
+         ^
+    symbol: class ArmorItem
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:33: error: cannot find symbol
+          Multimap<Attribute, AttributeModifier> modifiers = stack.getAttributeModifiers(slot);
+                                                                  ^
+    symbol:   method getAttributeModifiers(EquipmentSlot)
+    location: variable stack of type ItemStack
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:39: error: cannot find symbol
+                  if (modifier.getOperation() == AttributeModifier.Operation.ADDITION) {
+                              ^
+    symbol:   method getOperation()
+    location: variable modifier of type AttributeModifier
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ArmorSlots.java:40: error: cannot find symbol
+                      total += modifier.getAmount();
+                                       ^
+    symbol:   method getAmount()
+    location: variable modifier of type AttributeModifier
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:71: error: cannot find symbol
+              if (existing != null && Math.abs(existing.getAmount() - desired) < 0.0001) continue;
+                                                       ^
+    symbol:   method getAmount()
+    location: variable existing of type AttributeModifier
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmor.java:92: error: cannot find symbol
+          if (!ItemStack.isSameItemSameTags(previous, equipped) || player.level().isClientSide || player.isSilent()
+                        ^
+    symbol:   method isSameItemSameTags(ItemStack,ItemStack)
+    location: class ItemStack
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:112: error: cannot find symbol
+          Map<Enchantment, Integer> outerEnchantments = EnchantmentHelper.getEnchantments(outer);
+                                                                         ^
+    symbol:   method getEnchantments(ItemStack)
+    location: class EnchantmentHelper
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:114: error: cannot find symbol
+          EnchantmentHelper.getEnchantments(underlay).forEach((enchantment, level) ->
+                           ^
+    symbol:   method getEnchantments(ItemStack)
+    location: class EnchantmentHelper
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:125: error: cannot find symbol
+                      entry.getKey().isCurse() ? ChatFormatting.RED : ChatFormatting.GRAY);
+                                    ^
+    symbol:   method isCurse()
+    location: class Enchantment
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\LivingEntityMixin.java:26: error: cannot find symbol
+          int outerProtection = EnchantmentHelper.getDamageProtection(player.getArmorSlots(), source);
+                                                                            ^
+    symbol:   method getArmorSlots()
+    location: variable player of type Player
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:64: error: cannot find symbol
+              list.add(stack.save(entry));
+                            ^
+    symbol:   method save(CompoundTag)
+    location: variable stack of type ItemStack
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\mixin\PlayerEntityMixin.java:76: error: cannot find symbol
+              ItemStack stack = ItemStack.of(entry);
+                                         ^
+    symbol:   method of(CompoundTag)
+    location: class ItemStack
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\UnderlayNetworking.java:23: error: cannot find symbol
+          buffer.writeItem(UnderlayAccess.get(player, slot));
+                ^
+    symbol:   method writeItem(ItemStack)
+    location: variable buffer of type FriendlyByteBuf
+  84 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 6s
+1 actionable task: 1 executed

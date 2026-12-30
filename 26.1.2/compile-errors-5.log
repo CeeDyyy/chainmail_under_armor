@@ -1,0 +1,204 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.18.2
+
+> Task :compileJava FAILED
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+import net.minecraft.world.item.ItemStack;`r`nimport net.minecraft.world.item.TooltipFlag;
+                                          ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+import net.minecraft.world.item.ItemStack;`r`nimport net.minecraft.world.item.TooltipFlag;
+                                            ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: class, interface, enum, or record expected
+import net.minecraft.world.item.ItemStack;`r`nimport net.minecraft.world.item.TooltipFlag;
+                                                     ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:16: error: class, interface, enum, or record expected
+import net.minecraft.world.item.enchantment.Enchantment;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:17: error: class, interface, enum, or record expected
+import net.minecraft.world.item.enchantment.Enchantments;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:18: error: class, interface, enum, or record expected
+import net.minecraft.world.item.enchantment.ItemEnchantments;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:19: error: class, interface, enum, or record expected
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:20: error: class, interface, enum, or record expected
+import net.minecraft.network.chat.Style;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:22: error: class, interface, enum, or record expected
+import java.util.ArrayList;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:23: error: class, interface, enum, or record expected
+import java.util.LinkedHashMap;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:24: error: class, interface, enum, or record expected
+import java.util.List;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:25: error: class, interface, enum, or record expected
+import java.util.Locale;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:26: error: class, interface, enum, or record expected
+import java.util.Map;
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                  ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: not a statement
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                 ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: ';' expected
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                   ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: not a statement
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                    ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: ';' expected
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                         ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: not a statement
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                           ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: ';' expected
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                  ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                    ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: <identifier> expected
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                      ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                           ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                             ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                               ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+    private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                                 ^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:170: error: class, interface, enum, or record expected
+}
+^
+C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:1: error: compact source file should not have package declaration
+package com.example.chainmailunderarmor;
+^
+30 errors
+
+[Incubating] Problems report is available at: file:///C:/Users/CeeDy/Desktop/Minecraft%20modding/chainmail_under_armor/26.1.2/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: not a statement
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                   ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: not a statement
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                      ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: not a statement
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                             ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:1: error: compact source file should not have package declaration
+  package com.example.chainmailunderarmor;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.ItemStack;`r`nimport net.minecraft.world.item.TooltipFlag;
+                                                       ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:16: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.enchantment.Enchantment;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:17: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.enchantment.Enchantments;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:18: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.enchantment.ItemEnchantments;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:19: error: class, interface, enum, or record expected
+  import net.minecraft.world.item.enchantment.EnchantmentHelper;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:20: error: class, interface, enum, or record expected
+  import net.minecraft.network.chat.Style;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:22: error: class, interface, enum, or record expected
+  import java.util.ArrayList;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:23: error: class, interface, enum, or record expected
+  import java.util.LinkedHashMap;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:24: error: class, interface, enum, or record expected
+  import java.util.List;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:25: error: class, interface, enum, or record expected
+  import java.util.Locale;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:26: error: class, interface, enum, or record expected
+  import java.util.Map;
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:170: error: class, interface, enum, or record expected
+  }
+  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+  import net.minecraft.world.item.ItemStack;`r`nimport net.minecraft.world.item.TooltipFlag;
+                                            ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:15: error: illegal character: '`'
+  import net.minecraft.world.item.ItemStack;`r`nimport net.minecraft.world.item.TooltipFlag;
+                                              ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                    ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                    ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                      ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                             ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                               ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                                 ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: illegal character: '`'
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                                   ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: ';' expected
+1 actionable task: 1 executed
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                     ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: ';' expected
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                           ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: ';' expected
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                  ^
+  C:\Users\CeeDy\Desktop\Minecraft modding\chainmail_under_armor\26.1.2\src\main\java\com\example\chainmailunderarmor\ChainmailUnderArmorClient.java:40: error: <identifier> expected
+      private static void onTooltip(ItemStack stack, TooltipFlag context, List<Component> lines) {`r`n        addCombinedArmorDetails(stack, lines);`r`n    }`r`n`r`n    private static void addCombinedArmorDetails(ItemStack stack, List<Component> lines) {
+                                                                                                                                                        ^
+  30 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 4s

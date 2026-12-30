@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "chainmailunderarmor",
+  "version": "${version}",
+  "name": "Chainmail Under Armor",
+  "description": "Wear chainmail beneath another armor piece in each vanilla armor slot.",
+  "authors": ["Codex"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.chainmailunderarmor.ChainmailUnderArmor"],
+    "client": ["com.example.chainmailunderarmor.ChainmailUnderArmorClient"]
+  },
+  "mixins": ["chainmailunderarmor.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
